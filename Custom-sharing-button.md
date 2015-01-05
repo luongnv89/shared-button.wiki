@@ -64,6 +64,20 @@
 	};   
 
 
+    var config={
+		url:"http://luongnv.info/this-is-custom-url",   
+		title:"This is custom title",   
+		twitter:{   
+			via:'luongnv89',   
+			hashtags:'sharebutton'   
+		},   
+		email:{   
+			receiver:'luongnv89@gmail.com'   
+		}   
+	};   
+	sharebutton.createShareButton(config);   
+
+
 Create share button with the config:
 
 	sharebutton.createShareButton(config);
