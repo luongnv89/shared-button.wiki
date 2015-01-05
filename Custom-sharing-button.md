@@ -2,7 +2,7 @@
 
 1. Custom sharing content
 
-'	var config = {
+var config = {
 	/**
 	 * URL to share
 	 * Default: window.location.href
@@ -55,30 +55,30 @@
 	  /**
 	   * Email button
 	   */
-	  email:{
-	  	url:window.location.href,
-	  	subject:window.document.title,
-	  	body:window.document.title,
-	  	receiver:''
-	  }
+	   email:{
+	   	url:window.location.href,
+	   	subject:window.document.title,
+	   	body:window.document.title,
+	   	receiver:''
+	   }
 	};
-'
+
 Create share button with the config:
 
-`sharebutton.createShareButton(config);`
+	`sharebutton.createShareButton(config);`
 
-   
+
 For examples:   
 	var config={   
-	url:"http://luongnv.info/this-is-custom-url",   
-	title:"This is custom title",   
-	twitter:{   
-	via:'luongnv89',   
-	hashtags:'sharebutton'   
-    },   
-	email:{   
-	receiver:'luongnv89@gmail.com'   
-	}   
+		url:"http://luongnv.info/this-is-custom-url",   
+		title:"This is custom title",   
+		twitter:{   
+			via:'luongnv89',   
+			hashtags:'sharebutton'   
+		},   
+		email:{   
+			receiver:'luongnv89@gmail.com'   
+		}   
 	};   
 	sharebutton.createShareButton(config);   
 
