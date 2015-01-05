@@ -1,6 +1,6 @@
 # Custom sharing button
 
-1. Custom sharing content
+1. Custom sharing content   
 
     var config={
 		/**
