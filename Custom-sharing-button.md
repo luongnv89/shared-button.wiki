@@ -89,109 +89,109 @@
 		 },
 
 		 /**
-		 
+
 		  * Linkedin button
-		  
+
 		  * @type {Object}
-		  
+
 		  */
-		  
+
 		  linkedin:{
-		  
+
 		  /**
-		  
+
 		 	 * Default: config.url
-		 	 
+
 		 	 */
-		 	 
+
 		  	url:window.location.href,
-		  	
+
 		  	/**
-		  	
+
 		 	 * Default: config.title
-		 	 
+
 		 	 */
-		 	 
+
 		  	title:window.document.title,
-		  	
+
 		  	/**
-		  	
+
 		  	 * Default: config.desc
-		  	 
+
 		  	 */
-		  	 
+
 		  	summary:window.document.title,
-		  	
+
 		  	/**
-		  	
+
 		  	 * Default: window.location.href
-		  	 
+
 		  	 */
-		  	 
+
 		  	source:window.location.href
-		  	
+
 		  },
-		  
+
 		 /**
-		 
+
 		  * Google plus button
-		  
+
 		  * @type {Object}
-		  
+
 		  */
-		  
+
 		  googleplus:{
-		  
+
 		  	/**
-		  	
+
 		 	 * Default: config.url
-		 	 
+
 		 	 */
-		 	 
+
 		  	url:window.location.href
-		  	
+
 		  },
-		  
+
 		  /**
-		  
+
 		
 		* Email button
-		
+
 		
 		*/
-		
+
 		  email:{
-		  
+
 		  	/**
-		  	
+
 		 	 * Default: config.url
-		 	 
+
 		 	 */
-		 	 
+
 		  	url:window.location.href,
-		  	
+
 		  	/**
-		  	
+
 		 	 * Default: config.title
-		 	 
+
 		 	 */
-		 	 
+
 		  	subject:window.document.title,
-		  	
+
 		  	/**
-		  	
+
 		  	 * Default: config.desc
-		  	 
+
 		  	 */
-		  	 
+
 		  	body:window.document.title,
-		  	
+
 		  	receiver:''
-		  	
+
 		  }
-		  
+
 	};`
-	
+
 Create share button with the config:
 
 `sharebutton.createShareButton(config);`
@@ -199,7 +199,6 @@ Create share button with the config:
    
 For examples:   
 `var config={   
-
      url:"http://luongnv.info/this-is-custom-url",   
            title:"This is custom title",   
            twitter:{   
