@@ -198,6 +198,7 @@ Create share button with the config:
 
    
 For examples:   
+
 `var config={   
      url:"http://luongnv.info/this-is-custom-url",   
            title:"This is custom title",   
