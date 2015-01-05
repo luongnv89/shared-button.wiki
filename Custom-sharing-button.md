@@ -1,6 +1,6 @@
 # Custom sharing button
 
-1. Custom sharing content   
+Config detail:
 
     var config={
 		/**
@@ -63,21 +63,7 @@
 		}
 	};   
 
-
-    var config={
-		url:"http://luongnv.info/this-is-custom-url",   
-		title:"This is custom title",   
-		twitter:{   
-			via:'luongnv89',   
-			hashtags:'sharebutton'   
-		},   
-		email:{   
-			receiver:'luongnv89@gmail.com'   
-		}   
-	};   
-	sharebutton.createShareButton(config);   
-
-
+You can customize the configuration of share button anytime in the application as you want by reconfig and re-create share button.   
 Create share button with the config:
 
 	sharebutton.createShareButton(config);
