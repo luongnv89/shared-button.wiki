@@ -4,62 +4,62 @@
 
     var config = {
 		/**
-		 * URL to share
-		 * Default: window.location.href
-		 */
+		* URL to share
+		* Default: window.location.href
+		*/
 		url:window.location.href,
 		/**
-		 * Title to share
-		 * Default: window.document.title
-		 */
+		* Title to share
+		* Default: window.document.title
+		*/
 		title:window.document.title,
 		/**
-		 * Description of the sharing like the message to share
-		 * Default: window.document.title
-		 */
+		* Description of the sharing like the message to share
+		* Default: window.document.title
+		*/
 		desc:window.document.title,
 		/**
-		 * Config for twitter
-		 */
+		* Config for twitter
+		*/
 		twitter:{
-		 	url:window.location.href,
-		 	text:window.document.title,
-		 	via:'',
-		 	hashtags:'',
-		 	related:''
+			url:window.location.href,
+			text:window.document.title,
+			via:'',
+			hashtags:'',
+			related:''
 		},
 		/**
-		 * Config for facebook
-		 */
+		* Config for facebook
+		*/
 		facebook:{
-		 	url:window.location.href,
-		 	text:window.document.title
+			url:window.location.href,
+			text:window.document.title
 		},
 		/**
-		 * Linkedin button
-		 * @type {Object}
-		 */
+		* Linkedin button
+		* @type {Object}
+		*/
 		linkedin:{
-		  	url:window.location.href,
-		  	title:window.document.title,
-		  	summary:window.document.title,
-		  	source:window.location.href
+			url:window.location.href,
+			title:window.document.title,
+			summary:window.document.title,
+			source:window.location.href
 		},
 		/**
-		 * Google plus button
-		 * @type {Object}
-		 */
+		* Google plus button
+		* @type {Object}
+		*/
 		googleplus:{
-		  	url:window.location.href
+			url:window.location.href
 		},
 		/**
-		 * Email button
-		 */
+		* Email button
+		*/
 		email:{
-		   	url:window.location.href,
-		   	subject:window.document.title,
-		   	body:window.document.title,
-		   	receiver:''
+			url:window.location.href,
+			subject:window.document.title,
+			body:window.document.title,
+			receiver:''
 		}
 	};
 
