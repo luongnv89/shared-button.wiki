@@ -2,7 +2,7 @@
 
 1. Custom sharing content
 
-	var config = {
+	'var config = {
 		/**
 		 * URL to share
 		 * Default: window.location.href
@@ -61,7 +61,7 @@
 		  	body:window.document.title,
 		  	receiver:''
 		  }
-	};
+	};'
 
 Create share button with the config:
 
