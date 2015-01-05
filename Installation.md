@@ -5,6 +5,6 @@
 3. Create share button:
 `<div class='share-button'></div>`
 4. Create share button in your main javascript:
-sharebutton.createShareButton();
+`sharebutton.createShareButton();`
 
 5. Read more to see how to customize the sharing configuration.
