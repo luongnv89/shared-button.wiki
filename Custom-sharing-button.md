@@ -63,7 +63,6 @@ Config detail:
 		}
 	};   
 
-You can customize the configuration of share button anytime in the application as you want by reconfig and re-create share button.   
 Create share button with the config:
 
 	sharebutton.createShareButton(config);
