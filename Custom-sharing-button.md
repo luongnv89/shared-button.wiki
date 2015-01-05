@@ -70,7 +70,11 @@ Create share button with the config:
 
 For examples:
 
-    var config={   
+    var config={
+    	/**
+    	 * Test
+    	 * @type {String}
+    	 */
 		url:"http://luongnv.info/this-is-custom-url",   
 		title:"This is custom title",   
 		twitter:{   
