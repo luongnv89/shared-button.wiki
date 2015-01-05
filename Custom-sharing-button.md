@@ -2,7 +2,7 @@
 
 1. Custom sharing content
 
-	var config = {
+    var config = {
 		/**
 		 * URL to share
 		 * Default: window.location.href
@@ -69,7 +69,7 @@ Create share button with the config:
 
 
 For examples:   
-	var config={   
+    var config={   
 		url:"http://luongnv.info/this-is-custom-url",   
 		title:"This is custom title",   
 		twitter:{   
@@ -84,6 +84,3 @@ For examples:
 
 You can customize the configuration of share button anytime in the application as you want by reconfig and re-create share button.   
 
-If you want to mark something as code, indent it by 4 spaces.
-
-    <p>This has been indented 4 spaces.</p>
