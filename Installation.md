@@ -7,4 +7,4 @@
 4. Create share button in your main javascript:
 `sharebutton.createShareButton();`
 
-5. Read more to see how to customize the sharing configuration.
+5. Read more to see [how to customize the sharing configuration](https://github.com/luongnv89/share-button/wiki/Customize)
