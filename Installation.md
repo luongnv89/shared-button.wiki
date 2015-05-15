@@ -3,6 +3,7 @@
     * stylesheet: [sharebuttonstyle.css](https://raw.githubusercontent.com/luongnv89/share-button/master/sharebuttonstyle.css)
 2. Include them in your project:
 `<link rel="stylesheet" href="sharebuttonstyle.css]">`
+
 `<script src="sharebutton.js"></script>`
 3. Create share button element in your page:
 `<div class='share-button'></div>`
