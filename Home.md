@@ -6,6 +6,4 @@ Easy to create share button on the web page.
 * Linkedin
 * Email
 
-[See the demo](https://luongnv89.github.io/share-button/) 
-
 The others will be updated soon
